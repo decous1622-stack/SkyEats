@@ -34,23 +34,13 @@ logging:
         controller: info
 
 sky:
-  wechat:
-    login-mode: real
-    appid: wx88607117a082f737
-    secret: 9b3b51d2f73173a2532078ed8b5afa5c
-
+  datasource:
+    password: ${MYSQL_PASSWORD}
   jwt:
-    # 设置jwt签名加密时使用的秘钥
-    admin-secret-key: itcast
-    # 设置jwt过期时间
-    admin-ttl: 7200000
-    # 设置前端传递过来的令牌名称
-    admin-token-name: token
-    # 用户端，功能同上
-    user-secret-key: itcast
-    user-ttl: 7200000
-    user-token-name: authentication
-
+    admin-secret-key: ${JWT_ADMIN_SECRET}
+    user-secret-key: ${JWT_USER_SECRET}
+  wechat:
+    secret: ${WECHAT_SECRET}
   upload:
     dir-path: E:/TempFiles/software/Frontend/nginx-1.20.2/html/sky/upload
     access-url-prefix: http://localhost/upload/
