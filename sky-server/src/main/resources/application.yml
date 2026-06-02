@@ -34,6 +34,11 @@ logging:
         controller: info
 
 sky:
+  wechat:
+    login-mode: real
+    appid: wx88607117a082f737
+    secret: 9b3b51d2f73173a2532078ed8b5afa5c
+
   jwt:
     # 设置jwt签名加密时使用的秘钥
     admin-secret-key: itcast
