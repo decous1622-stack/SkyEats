@@ -1,9 +1,9 @@
 sky:
   datasource:
-    driver-class-name: com.mysql.cj.jdbc.Driver
-    host: localhost
-    port: 3306
-    database: sky_take_out
-    username: root
-    password: 123456
+    password: ${MYSQL_PASSWORD}
+  jwt:
+    admin-secret-key: ${JWT_ADMIN_SECRET}
+    user-secret-key: ${JWT_USER_SECRET}
+  wechat:
+    secret: ${WECHAT_SECRET}
 
